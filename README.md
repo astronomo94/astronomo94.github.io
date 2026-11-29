@@ -56,7 +56,7 @@ In March 2025 I was member of the LOC of the [_Celebrating 20 years of Swift Dis
 I was a member of the LOC of the conference ["An Extraordinary Journey Into The Transient Sky: from restless progenitor stars to explosive multi-messenger signals"](https://indico.ict.inaf.it/event/3024/) which was held in Padova on 1-4 April 2025.
 
 In February 2024 I was a tutor at the [2023 NEON Observing School](https://www2.mpia-hd.mpg.de/~korhonen/ORP_training/NEON2023/) for PhD students.
-In October 2026 I was an invited lecturer of the [ACME Hands-On Observational School in Optical Follow-Up of Transients](https://acme-asiago-sch.sciencesconf.org/) at the Asiago Astrophysical Observatory[^4](./Newsletter-USCA-18November2026.pdf "News").
+In October 2026 I was an invited lecturer of the [ACME Hands-On Observational School in Optical Follow-Up of Transients](https://acme-asiago-sch.sciencesconf.org/) at the Asiago Astrophysical Observatory. Read the news [here](./Newsletter-USCA-18November2026.pdf "").
 In April 2027 I will be a LOC member and possibly a tutor of the [INAF 'Francesco Lucchin' PhD School on Multimessenger Astronomy](https://indico.ict.inaf.it/event/3694/) on San Trovaso Island in Venice, Italy.
 
 Since June 2024 I'm a Junior Member of the International Astronomical Union ([IAU](https://iau.org/Profile?ID=42146)).
