@@ -1,14 +1,14 @@
 [
   {
-    "thumb": "img/thumb/m13_low.jpg",
-    "full": "img/full/r01055_p_v0 (54 images, color)_mosaic_bin3.jpg",
-    "titolo": "M 13",
-    "descrizione": "L’ammasso globulare M 13 osservato con il Telescopio Spaziale Roman. La foto è una 'eptacromia' realizzata combinando le immagini prese in 7 filtri dall’ottico al vicino infrarosso."
-   },
-   {
+    "thumb": "img/thumb/m101_low.jpg",
+    "full": "img/full/m101.jpg",
+    "titolo": "M13",
+    "descrizione": "M13."
+  },
+  {
     "thumb": "img/thumb/m101_low.jpg",
     "full": "img/full/m101.jpg",
     "titolo": "M 101",
-    "descrizione": "La galassia a spirale M 101, conosciuta come Galassia Girandola. Tricromia BVR ripresa con il Telescopio Schmidt dell'Osservatorio di Asiago."
+    "descrizione": "M101."
   }
 ]
