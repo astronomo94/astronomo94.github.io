@@ -70,8 +70,7 @@ Da Novembre 2021 in modalità remota, e dall'estate 2022 in presenza, ho fatto d
 Ho collaborato alla realizzazione della Notte Europea dei Ricercatori (European Research Night) presso la Specola dell'Osservatorio Astronomico di Padova.
 Dall'autunno 2022 ho iniziato a tenere conferenze di astronomia ed incontri al pubblico, incluse serate osservative del cielo stellato.
 
-<a href="gallery/index.html">Guarda la mia Galleria</a>
-
+Negli anni ho realizzato numerose foto a colori a partire da riprese ottenute sia da Terra con i telescopi dell'Osservatorio Astrofisico di Asiago a Cima Ekar, in particolare il Telescopio Schmidt, sia dallo spazio con i principali telescopi spaziali (HST, JWST, Euclid, Roman).
 [Guarda la mia Galleria](./gallery/)
 
 ## MISCELLANEOUS (in Italian)
