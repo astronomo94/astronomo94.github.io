@@ -71,6 +71,7 @@ Ho collaborato alla realizzazione della Notte Europea dei Ricercatori (European 
 Dall'autunno 2022 ho iniziato a tenere conferenze di astronomia ed incontri al pubblico, incluse serate osservative del cielo stellato.
 
 Negli anni ho realizzato numerose foto a colori a partire da riprese ottenute sia da Terra con i telescopi dell'Osservatorio Astrofisico di Asiago a Cima Ekar, in particolare il Telescopio Schmidt, sia dallo spazio con i principali telescopi spaziali (HST, JWST, Euclid, Roman).
+
 [Guarda la mia Galleria](./gallery/)
 
 ## MISCELLANEOUS (in Italian)
