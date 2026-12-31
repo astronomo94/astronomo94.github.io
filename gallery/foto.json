@@ -10,5 +10,11 @@
     "full": "img/full/ngc1433.jpg",
     "titolo": "M 13",
     "descrizione": "L'ammasso globulare M 13 osservato con il Telescopio Spaziale Roman. La foto è una 'eptacromia' realizzata combinando le immagini prese in 7 filtri dall'ottico al vicino infrarosso. "
-  }
+  },
+  {
+    "thumb": "img/thumb/ngc1433_low.jpg",
+    "full": "img/full/ngc1433.jpg",
+    "titolo": "M 101",
+    "descrizione": "La galassia a spirale M 101, conosciuta come Galassia Girandola."
+  },
 ]
