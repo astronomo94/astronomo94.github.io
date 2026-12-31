@@ -1,15 +1,27 @@
 [
   {
-    "thumb": "img/thumb/m13_low.jpeg",
-    "full": "img/full/m13_bin3.jpg",
-    "titolo": "M14",
-    "descrizione": "M14."
+    "thumb": "img/thumb/Carena_low.jpg",
+    "full": "img/full/Carena.jpeg",
+    "titolo": "Nebulosa della Carena",
+    "descrizione": "Una porzione della Nebulosa della Carena (NGC 3324), una personale rielaborazione della prima immagine del Telescopio Spaziale Roman resa pubblica. La foto è una 'eptacromia' realizzata combinando le immagini prese in 7 filtri dall'ottico al vicino infrarosso."
   },
   {
-    "thumb": "img/thumb/M101_low.jpg",
+    "thumb": "img/thumb/NGC1433_low.jpeg",
+    "full": "img/full/NGC1433.jpg",
+    "titolo": "NGC 1433 e SN 2026ahvu",
+    "descrizione": "La galassia a spirale NGC 1433 osservata con il Telescopio Spaziale Roman. La foto è una 'eptacromia' realizzata combinando le immagini prese in 7 filtri dall'ottico al vicino infrarosso. La stella blu in basso a sinistra rispetto al nucleo della galassia è la Supernova SN 2026ahvu."
+  },
+  {
+    "thumb": "img/thumb/m13_low.jpeg",
     "full": "img/full/m13_bin3.jpg",
     "titolo": "M 13",
     "descrizione": "L'ammasso globulare M 13, detto anche il Grande Ammasso di Ercole, osservato con il Telescopio Spaziale Roman. La foto è una 'eptacromia' realizzata combinando le immagini prese in 7 filtri dall’ottico al vicino infrarosso."
+  },
+  {
+    "thumb": "img/thumb/NGC2506_low.jpeg",
+    "full": "img/full/NGC2506.jpg",
+    "titolo": "NGC 2506",
+    "descrizione": "L'ammasso aperto NGC 2506, osservato con il Telescopio Spaziale Roman. La striscia nera è una porzione di cielo non coperta dal mosaico dei detectors."
   },
   {
     "thumb": "img/thumb/M101_low.jpg",
