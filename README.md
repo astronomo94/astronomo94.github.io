@@ -72,6 +72,8 @@ Dall'autunno 2022 ho iniziato a tenere conferenze di astronomia ed incontri al p
 
 <a href="gallery/index.html">Guarda la mia Galleria</a>
 
+[Guarda la mia Galleria](./gallery/)
+
 ## MISCELLANEOUS (in Italian)
 ![Another picture of me, with my trombone](./images/me.jpg)
 
