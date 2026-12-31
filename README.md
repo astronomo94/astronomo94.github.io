@@ -70,6 +70,8 @@ Da Novembre 2021 in modalità remota, e dall'estate 2022 in presenza, ho fatto d
 Ho collaborato alla realizzazione della Notte Europea dei Ricercatori (European Research Night) presso la Specola dell'Osservatorio Astronomico di Padova.
 Dall'autunno 2022 ho iniziato a tenere conferenze di astronomia ed incontri al pubblico, incluse serate osservative del cielo stellato.
 
+<a href="gallery/index.html">Guarda la mia Galleria</a>
+
 ## MISCELLANEOUS (in Italian)
 ![Another picture of me, with my trombone](./images/me.jpg)
 
