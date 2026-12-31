@@ -28,5 +28,11 @@
     "full": "img/full/M101.jpg",
     "titolo": "M 101",
     "descrizione": "La galassia a spirale M101, conosciuta come Galassia Girandola. Tricromia BVR ottenuta con il Telescopio Schmidt dell'Osservatorio Astrofisico di Asiago."
+  },
+  {
+    "thumb": "img/thumb/Rosetta_low.jpg",
+    "full": "img/full/Rosetta-finale-pixel-clarity.jpg",
+    "titolo": "Nebulosa Rosetta",
+    "descrizione": "La Nebulosa Rosetta, una zona di formazione stellare nella costellazione dell'Unicorno. Tricromia BVR ottenuta con il Telescopio Schmidt dell'Osservatorio Astrofisico di Asiago."
   }
 ]
