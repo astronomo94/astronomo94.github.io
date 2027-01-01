@@ -17,42 +17,49 @@
     "thumb": "img/thumb/m13_low.jpeg",
     "full": "img/full/m13_bin3.jpg",
     "titolo": "M 13",
+    "categoria": "Telescopio Spaziale Roman",
     "descrizione": "L'ammasso globulare M 13, detto anche il Grande Ammasso di Ercole, osservato con il Telescopio Spaziale Roman. La foto è una 'eptacromia' realizzata combinando le immagini prese in 7 filtri dall’ottico al vicino infrarosso."
   },
   {
     "thumb": "img/thumb/NGC2506_low.jpeg",
     "full": "img/full/NGC2506.jpg",
     "titolo": "NGC 2506",
+    "categoria": "Telescopio Spaziale Roman",
     "descrizione": "L'ammasso aperto NGC 2506, osservato con il Telescopio Spaziale Roman. La striscia nera è una porzione di cielo non coperta dal mosaico dei detectors."
   },
   {
     "thumb": "img/thumb/NGC895_low.jpeg",
     "full": "img/full/NGC895.jpg",
     "titolo": "NGC 895",
+    "categoria": "Telescopio Spaziale Roman",
     "descrizione": "La galassia a spirale NGC 895, una delle prime osservazioni scientifiche del Telescopio Roman. C'è anche un ammasso di galassie nell'angolo in alto a destra."
   },
   {
     "thumb": "img/thumb/cosmic_wall_low.jpeg",
     "full": "img/full/jw02731-o001_t017_nircam_clear-f-_6-images_-color__mosaic_bin2.jpg",
     "titolo": "Scogliera Cosmica",
+    "categoria": "Telescopio Spaziale James Webb",
     "descrizione": "La famosa Scogliera Cosmica, all'interno della Nebulosa Carena o NGC 3324. La foto è una 'esacromia' realizzata combinando le immagini prese in 6 filtri nel vicino infrarosso dal Telescopio Spaziale James Webb. Si tratta di una rielaborazione simile a quella prodotta dalla NASA della prima immagine del JWST resa pubblica."
   },
   {
     "thumb": "img/thumb/pillars_low.jpeg",
     "full": "img/full/jw02739-o001_t001_nircam_clear-f-_6-images_-color__mosaic_crop_bin3.jpg",
     "titolo": "Pilastri della Creazione",
+    "categoria": "Telescopio Spaziale James Webb",
     "descrizione": "I famosi Pilastri della Creazione, all'interno della Nebulosa Aquila o M 16. La foto è una 'esacromia' realizzata combinando le immagini prese in 6 filtri nel vicino infrarosso dal Telescopio Spaziale James Webb. Si tratta di una rielaborazione simile a quella prodotta dalla NASA."
   },
   {
     "thumb": "img/thumb/M101_low.jpg",
     "full": "img/full/M101.jpg",
     "titolo": "M 101",
+    "categoria": "Telescopio Schmidt 67/92 dell'Osservatorio di Asiago",
     "descrizione": "La galassia a spirale M101, conosciuta come Galassia Girandola. Tricromia BVR ottenuta con il Telescopio Schmidt dell'Osservatorio Astrofisico di Asiago."
   },
   {
     "thumb": "img/thumb/Rosetta_low.jpg",
     "full": "img/full/Rosetta-finale-pixel-clarity.jpg",
     "titolo": "Nebulosa Rosetta",
+    "categoria": "Telescopio Schmidt 67/92 dell'Osservatorio di Asiago",
     "descrizione": "La Nebulosa Rosetta, una zona di formazione stellare nella costellazione dell'Unicorno. Tricromia BVR ottenuta con il Telescopio Schmidt dell'Osservatorio Astrofisico di Asiago."
   }
 ]
