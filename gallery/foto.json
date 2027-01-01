@@ -43,17 +43,17 @@
   },
   {
     "thumb": "img/thumb/pillars_low.jpeg",
-    "full": "img/full/jw02733-o001_t001_nircam_clear-f-_6-images_-color__mosaic_crop.jpg",
-    "titolo": "Nebulosa Anello del sud",
-    "categoria": "Telescopio Spaziale James Webb",
-    "descrizione": "La Nebulosa planetaria NGC 3132, nota anche come Nebulosa Anello del sud, nella costellazione delle Vele. La foto è una 'esacromia' realizzata combinando le immagini prese in 6 filtri nel vicino infrarosso. Si tratta di una rielaborazione simile a quella prodotta dalla NASA di una delle prime immagini rese pubbliche."
-  },
-  {
-    "thumb": "img/thumb/NGC3132_low.jpeg",
     "full": "img/full/jw02739-o001_t001_nircam_clear-f-_6-images_-color__mosaic_crop_bin3.jpg",
     "titolo": "Pilastri della Creazione",
     "categoria": "Telescopio Spaziale James Webb",
     "descrizione": "I famosi Pilastri della Creazione, all'interno della Nebulosa Aquila o M 16. La foto è una 'esacromia' realizzata combinando le immagini prese in 6 filtri nel vicino infrarosso. Si tratta di una rielaborazione simile a quella prodotta dalla NASA."
+  },
+  {
+    "thumb": "img/thumb/NGC3132_low.jpeg",
+    "full": "img/full/jw02733-o001_t001_nircam_clear-f-_6-images_-color__mosaic_crop.jpg",
+    "titolo": "Nebulosa Anello del sud",
+    "categoria": "Telescopio Spaziale James Webb",
+    "descrizione": "La Nebulosa planetaria NGC 3132, nota anche come Nebulosa Anello del sud, nella costellazione delle Vele. La foto è una 'esacromia' realizzata combinando le immagini prese in 6 filtri nel vicino infrarosso. Si tratta di una rielaborazione simile a quella prodotta dalla NASA di una delle prime immagini rese pubbliche."
   },
   {
     "thumb": "img/full/NGC2403_low.jpeg",
