@@ -48,13 +48,29 @@
             font-weight: 500;
         }
 
-        /* Griglia Galleria */
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 1.5rem;
+        /* Contenitore principale e Sezioni */
+        .gallery-container {
             max-width: 1200px;
             margin: 0 auto;
+        }
+
+        .gallery-section {
+            margin-bottom: 3rem;
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            margin: 0 0 1.2rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--text-main);
+        }
+
+        /* Griglia interna di ogni singola sezione */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 1.5rem;
         }
 
         .photo-card {
@@ -148,7 +164,7 @@
         <a href="../index.html">← Torna alla Home</a>
     </header>
 
-    <main class="gallery-grid" id="gallery"></main>
+    <main class="gallery-container" id="gallery"></main>
 
     <!-- Finestra per foto a piena risoluzione -->
     <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
