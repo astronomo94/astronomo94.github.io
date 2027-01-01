@@ -3,12 +3,14 @@
     "thumb": "img/thumb/Carena_low.jpg",
     "full": "img/full/Carena.jpeg",
     "titolo": "Nebulosa della Carena",
+    "categoria": "Telescopio Spaziale Roman",
     "descrizione": "Una porzione della Nebulosa della Carena (NGC 3324), una personale rielaborazione della prima immagine del Telescopio Spaziale Roman resa pubblica. La foto è una 'eptacromia' realizzata combinando le immagini prese in 7 filtri dall'ottico al vicino infrarosso."
   },
   {
     "thumb": "img/thumb/NGC1433_low.jpeg",
     "full": "img/full/NGC1433.jpg",
     "titolo": "NGC 1433 e SN 2026ahvu",
+    "categoria": "Telescopio Spaziale Roman",
     "descrizione": "La galassia a spirale NGC 1433 osservata con il Telescopio Spaziale Roman. La foto è una 'eptacromia' realizzata combinando le immagini prese in 7 filtri dall'ottico al vicino infrarosso. La stella blu in basso a sinistra rispetto al nucleo della galassia è la Supernova SN 2026ahvu."
   },
   {
