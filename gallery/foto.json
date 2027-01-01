@@ -18,7 +18,7 @@
     "full": "img/full/m13_bin3.jpg",
     "titolo": "M 13",
     "categoria": "Telescopio Spaziale Roman",
-    "descrizione": "L'ammasso globulare M 13, detto anche il Grande Ammasso di Ercole. La foto è una 'eptacromia' realizzata combinando le immagini prese in 7 filtri dall’ottico al vicino infrarosso."
+    "descrizione": "L'ammasso globulare M 13, detto anche il Grande Ammasso di Ercole. La foto è una 'eptacromia' realizzata combinando le immagini prese in 7 filtri dall'ottico al vicino infrarosso."
   },
   {
     "thumb": "img/thumb/NGC2506_low.jpeg",
@@ -47,6 +47,27 @@
     "titolo": "Pilastri della Creazione",
     "categoria": "Telescopio Spaziale James Webb",
     "descrizione": "I famosi Pilastri della Creazione, all'interno della Nebulosa Aquila o M 16. La foto è una 'esacromia' realizzata combinando le immagini prese in 6 filtri nel vicino infrarosso. Si tratta di una rielaborazione simile a quella prodotta dalla NASA."
+  },
+  {
+    "thumb": "img/full/NGC2403_low.jpeg",
+    "full": "img/full/NGC2403.jpg",
+    "titolo": "NGC 2403",
+    "categoria": "Telescopio Spaziale Euclid",
+    "descrizione": "La Galassia a spirale NGC 2403, nella costellazione dell'Orsa Maggiore. La foto è una 'tricromia' realizzata combinando le immagini prese in 3 filtri nel vicino infrarosso."
+  },
+  {
+    "thumb": "img/full/IC10_low.jpeg",
+    "full": "img/full/IC10.jpg",
+    "titolo": "IC 10",
+    "categoria": "Telescopio Spaziale Euclid",
+    "descrizione": "La Galassia irregolare IC 10, nella costellazione di Cassiopea. Si trova ad appena 3 milioni di anni luce di distanza, ed è un membro del Gruppo Locale, a cui appartiene anche la Via Lattea. La foto è una 'tricromia' realizzata combinando le immagini prese in 3 filtri nel vicino infrarosso."
+  },
+  {
+    "thumb": "img/full/m82_euclid.jpeg",
+    "full": "img/full/m82_euclid.jpeg",
+    "titolo": "M 82",
+    "categoria": "Telescopio Spaziale Euclid",
+    "descrizione": "La Galassia Sigaro, o M 82, appartenente al gruppo di galassie di M 81. La foto è una 'quadricromia' realizzata combinando le immagini prese in 4 filtri dall'ottico al vicino infrarosso."
   },
   {
     "thumb": "img/thumb/M101_low.jpg",
