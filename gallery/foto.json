@@ -11,7 +11,7 @@
     "full": "img/full/NGC1433.jpg",
     "titolo": "NGC 1433 e SN 2026ahvu",
     "categoria": "Telescopio Spaziale Roman",
-    "descrizione": "La galassia a spirale NGC 1433. La foto è una 'eptacromia' realizzata combinando le immagini prese in 7 filtri dall'ottico al vicino infrarosso. La stella blu in basso a sinistra rispetto al nucleo della galassia è la Supernova SN 2026ahvu."
+    "descrizione": "La galassia a spirale barrata NGC 1433. La foto è una 'eptacromia' realizzata combinando le immagini prese in 7 filtri dall'ottico al vicino infrarosso. La stella blu in basso a sinistra rispetto al nucleo della galassia è la Supernova SN 2026ahvu."
   },
   {
     "thumb": "img/thumb/m13_low.jpeg",
@@ -26,6 +26,13 @@
     "titolo": "NGC 2506",
     "categoria": "Telescopio Spaziale Roman",
     "descrizione": "L'ammasso aperto NGC 2506. La striscia nera è una porzione di cielo non coperta dal mosaico dei detectors."
+  },
+  {
+    "thumb": "img/thumb/NGC300_low.jpg",
+    "full": "img/full/NGC300.jpeg",
+    "titolo": "NGC 300",
+    "categoria": "Telescopio Spaziale Roman",
+    "descrizione": "La galassia a spirale NGC 300, una delle più vicine alla Via Lattea al di fuori del Gruppo Locale, a soli 6 milioni di anni luce."
   },
   {
     "thumb": "img/thumb/NGC895_low.jpeg",
@@ -49,21 +56,21 @@
     "descrizione": "I famosi Pilastri della Creazione, all'interno della Nebulosa Aquila o M 16. La foto è una 'esacromia' realizzata combinando le immagini prese in 6 filtri nel vicino infrarosso. Si tratta di una rielaborazione simile a quella prodotta dalla NASA."
   },
   {
-    "thumb": "img/thumb/NGC3132_low.jpeg",
+    "thumb": "img/thumb/NGC3132_low.jpg",
     "full": "img/full/jw02733-o001_t001_nircam_clear-f-_6-images_-color__mosaic_crop.jpg",
     "titolo": "Nebulosa Anello del sud",
     "categoria": "Telescopio Spaziale James Webb",
     "descrizione": "La Nebulosa planetaria NGC 3132, nota anche come Nebulosa Anello del sud, nella costellazione delle Vele. La foto è una 'esacromia' realizzata combinando le immagini prese in 6 filtri nel vicino infrarosso. Si tratta di una rielaborazione simile a quella prodotta dalla NASA di una delle prime immagini rese pubbliche."
   },
   {
-    "thumb": "img/full/NGC2403_low.jpeg",
+    "thumb": "img/full/NGC2403_low.jpg",
     "full": "img/full/NGC2403.jpg",
     "titolo": "NGC 2403",
     "categoria": "Telescopio Spaziale Euclid",
     "descrizione": "La Galassia a spirale NGC 2403, nella costellazione dell'Orsa Maggiore. La foto è una 'tricromia' realizzata combinando le immagini prese in 3 filtri nel vicino infrarosso."
   },
   {
-    "thumb": "img/full/IC10_low.jpeg",
+    "thumb": "img/full/IC10_low.jpg",
     "full": "img/full/IC10.jpg",
     "titolo": "IC 10",
     "categoria": "Telescopio Spaziale Euclid",
@@ -89,5 +96,12 @@
     "titolo": "Nebulosa Rosetta",
     "categoria": "Telescopio Schmidt 67/92 dell'Osservatorio di Asiago",
     "descrizione": "La Nebulosa Rosetta, una zona di formazione stellare nella costellazione dell'Unicorno. Tricromia BVR."
+  },
+  {
+    "thumb": "img/full/M82.png",
+    "full": "img/full/M82.png",
+    "titolo": "M 82",
+    "categoria": "Telescopio Schmidt 67/92 dell'Osservatorio di Asiago",
+    "descrizione": "La Galassia Sigaro, o M 82, appartenente al gruppo di galassie di M 81. Tricromia BVR."
   }
 ]
